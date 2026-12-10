@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Santa's Surprise Offers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="lights" id="lights" aria-hidden="true"></div>
+
+<main class="wrap">
+  <header class="hero">
+    <div class="logos"><img src="images/dangles.png" alt="Dangles" width="68" height="56"><span class="sep" aria-hidden="true"></span><img src="images/nightfloss.png" alt="Night Floss" width="97" height="56"></div>
+    <div><span class="badge">Christmas offers</span></div>
+    <h1>Open a gift, <em>win an offer</em></h1>
+    <p class="lede">Six presents are waiting under the tree. Pick one, see what Santa left inside, and show us your ticket on WhatsApp.</p>
+    <ol class="steps">
+      <li><b>1</b>Pick one gift</li>
+      <li><b>2</b>Screenshot your ticket</li>
+      <li><b>3</b>Send it on WhatsApp</li>
+    </ol>
+    <div class="again" id="again" hidden>
+      <span>You already opened your gift. Your ticket is saved here.</span>
+      <button class="btn dark" id="showTicket" type="button">Show my ticket</button>
+    </div>
+  </header>
+
+  <section class="board" id="board" aria-label="Six gifts, pick one"></section>
+
+  <section class="terms" id="terms">
+    <div class="terms-card">
+      <h2>Terms and conditions</h2>
+      <ul>
+        <li>Each customer can open one gift only. Once opened, the gift cannot be changed or swapped.</li>
+        <li>Opening the page again on the same device shows the same ticket. Other gifts stay closed.</li>
+        <li>Send us a screenshot of your full ticket on WhatsApp. The code and the opened date and time must be visible.</li>
+        <li>Each code works for one purchase only and cannot be shared or reused.</li>
+        <li>Offers are valid until <span data-valid></span> and apply to selected items only. We will show you the eligible goods on WhatsApp.</li>
+        <li>Offers cannot be combined with other discounts and cannot be exchanged for cash.</li>
+        <li>Edited, cropped or duplicate screenshots will not be accepted. Our decision is final.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <span class="f-title">Merry Christmas!</span>
+    Wrapped with love, just for you.
+  </footer>
+</main>
+
+<div class="overlay" id="overlay" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
